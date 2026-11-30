@@ -38,10 +38,14 @@
     appearance: none;
     width: 25px;
     height: 25px;
+    
     border: none;
     background-image: url("../../assets/icons/checklist/emptybox.png");
     border-radius: 5px;
     cursor: pointer;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
 }
 
 .checklist input[type="checkbox"]:checked {
