@@ -5,6 +5,16 @@ body {
     
 }
 
+.click-heart {
+    position: fixed;
+    pointer-events: none;
+    width: 14px;
+    height: auto;
+    object-fit: contain;
+    z-index: 9999;
+    will-change: transform, opacity;
+}
+
 
 @font-face {
     font-family: "Lora";
