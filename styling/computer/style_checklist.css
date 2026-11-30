@@ -34,11 +34,17 @@
 .checklist .title {
     font-weight: 300;
 }
+
+.checklist .checkbox{
+    display: flex;
+    align-items: center;
+}
+
 .checklist input[type="checkbox"] {
     appearance: none;
     width: 32px;
     height: 32px;
-  
+    margin-right: 5px;
     border: none;
     background-image: url("../../assets/icons/checklist/emptybox.png");
     background-size: contain;
@@ -58,6 +64,10 @@
     background-position: center;
 
 }   
+
+.checklist input[type="checkbox"]:hover{
+     cursor: url("../../assets/cursor2.png"), auto;
+}
 
 
 .checklist input[type="checkbox"]#task1:checked {
@@ -129,4 +139,5 @@
 
 #p-red{
     color: rgba(142, 2, 63, 1);
+    font-weight: 450;
 }

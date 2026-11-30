@@ -270,7 +270,8 @@ header .menu {
 }
 
 .section p {
-    font-size: 1vw;
+    font-size: 22px;
+    font-weight: 300;
     font-family: "Jakarta";
 }
 
