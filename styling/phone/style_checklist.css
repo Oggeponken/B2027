@@ -44,7 +44,7 @@
 }
 
 .checklist input[type="checkbox"]:checked {
-    background-image: url("../assets/icons/checked.png");
+    background-image: url("../../assets/icons/checked.png");
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
