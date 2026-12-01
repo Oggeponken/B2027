@@ -42,9 +42,9 @@
 
 .checklist input[type="checkbox"] {
     appearance: none;
-    width: 32px;
-    height: 32px;
-    margin-right: 5px;
+    width: 1.25vw;
+    height: 1.25vw;
+    margin-right: 1vw;
     border: none;
     background-image: url("../../assets/icons/checklist/emptybox.png");
     background-size: contain;
@@ -55,10 +55,9 @@
 }
 
 .checklist input[type="checkbox"]:checked {
-    width: 45px;
-    height: 47px;
-    margin-right: -10px;
-    margin-top: -12px;
+    width: 1.7578125vw;
+    height: 1.7578125vw;
+   
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
