@@ -357,8 +357,8 @@ h4{
 
 button:hover{
     cursor: url("../../assets/cursor2.png"), auto;
-     background-color:rgba(223, 98, 138, 1);
-     border-color:rgba(223, 98, 138, 1);
+     background-color:rgba(223, 98, 138, 1) !important;
+     border-color:rgba(223, 98, 138, 1) !important;
    
 }
 
