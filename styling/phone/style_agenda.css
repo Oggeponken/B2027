@@ -20,10 +20,10 @@
 
 
 
-#agenda{
+#agenda {
     display: grid;
+    grid-template-columns: repeat(2, 1fr);
     grid-template-rows: repeat(2, auto);
-    grid-auto-flow: column;
     row-gap: 1.5vh;
     column-gap: 0.5vw;
     margin-top: 2vw;
