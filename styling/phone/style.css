@@ -386,17 +386,22 @@ h4{
    
 }
 
+
+
+#index-buttons{
+    display: flex;
+    align-items: center;
+}
+
 #register-button{
     
     background-color:rgba(142, 2, 63, 1);
     font-family: "Playwright";
-    
-    border-color: rgb(75, 0, 32)!important;
     font-size: 5vw;
     font-weight: 200;
     color: white;
     
-      border: 8px solid;
+    border: 8px solid rgba(223, 98, 138, 0.4);;
     height: 25vw;
     width: 75vw;
     margin-bottom: 2vw;
@@ -405,27 +410,16 @@ h4{
 
 }
 
-#register-button:hover{
-    cursor:crosshair;
-    background-color: rgb(235, 230, 250);
-}
-
-#agenda-button:hover{
-    cursor:crosshair;
-    background-color: #D9CDF9;
-}
 
 
 
 #agenda-button{
     background-color: rgba(179, 204, 226, 0.46);
-    border-color:rgba(179, 204, 226, 1)!important;
     font-family: "Playwright";
     font-size: 5vw;
     font-weight: 200;
-  
 
-    border: 8px solid;
+    border: 8px solid rgba(179, 204, 226, 1);
     height: 25vw;
     width: 75vw;
     margin-top: 2vw;
@@ -434,8 +428,8 @@ h4{
 }
 
 #index-buttons button:active{
-     background-color: rgba(184, 197, 107, 1);
-    border-color:rgba(184, 197, 107, 1) !important;
+    background-color: rgba(142, 2, 63, 1);
+    border-color:rgba(142, 2, 63, 1);
 }
 
 
