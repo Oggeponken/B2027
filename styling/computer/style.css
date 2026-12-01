@@ -327,6 +327,7 @@ h4{
     justify-content: center;
 }
 
+
 #register-button{  
     color: rgba(255, 255, 250, 1);
     background-color:rgba(142, 2, 63, 1);
@@ -363,21 +364,21 @@ button:hover{
 
 #register-button:hover{
     cursor: url("../../assets/cursor2.png"), auto;
-    background-color:rgba(142, 2, 63, 1);
-     border-color:rgba(142, 2, 63, 1);
+    background-color:rgba(223, 98, 138, 1);
+     border-color:rgba(223, 98, 138, 1);
 
 }
 
 #agenda-button:hover{
     cursor: url("../../assets/cursor2.png"), auto;
-    background-color: rgba(142, 2, 63, 1);
-    border-color:rgba(142, 2, 63, 1);
+    background-color: rgba(223, 98, 138, 1);
+    border-color:rgba(223, 98, 138, 1);
 }
 
 
 #index-buttons button:active{
-    background-color: rgba(142, 2, 63, 1);
-    border-color:rgba(142, 2, 63, 1);
+    background-color: rgba(223, 98, 138, 1);
+    border-color:rgba(223, 98, 138, 1);
 }
 
 
