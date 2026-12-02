@@ -323,10 +323,16 @@ h4{
 
 #index-buttons{
     display: flex;
-    align-items: center;
+ 
     justify-content: center;
 }
 
+#index-buttons button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
 
 #register-button{  
     color: rgba(255, 255, 250, 1);
@@ -412,12 +418,17 @@ p2{
     margin-top: 4vw;
 }
 
+#section-sketch1{
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+}
+
 #sketch1{
+  
     width: 25vw;
     height: auto;
-    position: relative;
-    left: 40%;
-    transform: translateX(-50%);
+ 
     margin-top: 6vw;
 }
 
