@@ -8,8 +8,8 @@ function toggleMenu() {
     header.classList.toggle("collapsed");
 
     buttonImage.src = header.classList.contains("collapsed")
-        ? "assets/icons/hamburger.svg"
-        : "assets/icons/hamburger2.svg";
+        ? "assets/icons/hamburger2.svg"
+        : "assets/icons/hamburger.svg";
 }
 
 document.addEventListener("click", function(event) {
