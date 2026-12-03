@@ -183,7 +183,7 @@ header .menu {
     border: none;
     object-fit: contain;
    
-    margin-left: 10%;
+    margin-left: 5%;
     
 
 }
@@ -198,8 +198,7 @@ header .menu {
 .top-menu #top-icon{
     height: 75%;
     width: auto;
-     margin-right: 10% !important;
-     margin-left: auto;
+     margin: auto;
 }
 
 .top-menu #button{
