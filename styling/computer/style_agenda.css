@@ -75,13 +75,17 @@ summary {
     width: 15vw; 
 }
 
+button:hover{
+    background-color:transparent !important;
+}
+
 button.close.icon{
     position:absolute;
     top:1%;
     right: 0.75%;
     width:20px;
     height:20px;
-    background-image: url("../../assets/icons/closeicon.png");
+    background-image: url("../../assets/icons/closeicon.svg");
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
@@ -103,7 +107,7 @@ button.arrow{
 
 button.arrow.left{
     left:-5vw;
-    background-image: url("../../assets/icons/ArrowLeft.png");
+    background-image: url("../../assets/icons/ArrowLeft.svg");
     background-color: transparent;
     background-size: contain;
     background-repeat: no-repeat;
@@ -112,7 +116,7 @@ button.arrow.left{
 
 button.arrow.right{
     right:-5vw;
-    background-image: url("../../assets/icons/ArrowRight.png");
+    background-image: url("../../assets/icons/ArrowRight.svg");
     background-color: transparent;
     background-size: contain;
     background-repeat: no-repeat;

@@ -78,15 +78,7 @@ summary {
 }
 
 button.close.icon{
-    position:absolute;
-    top:2%;
-    right: 1.5%;
-    width:5vw;
-    height:5vw;
-    background-image: url("../../assets/icons/closeicon.png");
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-position: center;
+
     border: none;
     display: none;
 }
@@ -106,7 +98,7 @@ button.arrow{
 
 button.arrow.left{
     left:-5vw;
-    background-image: url("../../assets/icons/ArrowLeft.png");
+    background-image: url("../../assets/icons/ArrowLeft.svg");
     background-color: transparent;
     background-size: contain;
     background-repeat: no-repeat;
@@ -115,7 +107,7 @@ button.arrow.left{
 
 button.arrow.right{
     right:-5vw;
-    background-image: url("../../assets/icons/ArrowRight.png");
+    background-image: url("../../assets/icons/ArrowRight.svg");
     background-color: transparent;
     background-size: contain;
     background-repeat: no-repeat;
