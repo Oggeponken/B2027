@@ -198,7 +198,7 @@ header .menu {
 .top-menu #top-icon{
     height: 75%;
     width: auto;
-     margin: auto;
+     margin-left: 25%;
 }
 
 .top-menu #button{
