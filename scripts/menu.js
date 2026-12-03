@@ -8,13 +8,13 @@ function toggleMenu() {
     header.classList.toggle("collapsed");
 
     buttonImage.src = header.classList.contains("collapsed")
-        ? "assets/icons/hamburger.png"
-        : "assets/icons/hamburger2.png";
+        ? "assets/icons/hamburger.svg"
+        : "assets/icons/hamburger2.svg";
 }
 
 document.addEventListener("click", function(event) {
     if (!topMenu.contains(event.target) && !header.contains(event.target)) {
         header.classList.add("collapsed");
-        buttonImage.src = "assets/icons/hamburger.png";
+        buttonImage.src = "assets/icons/hamburger.svg";
     }
 });

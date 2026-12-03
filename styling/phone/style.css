@@ -330,8 +330,8 @@ header .menu {
     font-family: "Playwright";
     font-size: 5vw;
     font-weight: 550;
-    margin-top: 2vh !important;
-    margin-bottom: 2vh !important;
+   
+    margin-bottom: 1vh !important;
 }
 
 .section p {
@@ -342,7 +342,7 @@ header .menu {
 
 
 #p-last{
-    margin-bottom: 4vw;
+    margin-bottom: 2vh;
 }
 #p-intro{
     font-size: 1.25vw;
