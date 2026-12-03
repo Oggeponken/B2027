@@ -504,10 +504,11 @@ p2{
 .footer #container{
   
 
-    height: 40%;
+    height: 50%;
     max-width: 100%;
     overflow: hidden;
     box-sizing: border-box;
+    row-gap: 5%;
    
 
     
