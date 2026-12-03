@@ -188,7 +188,7 @@ button.arrow.right{
 .day-container.expanded p{
     text-align: left;
     display: block;
-    font-size: 20px;
+    font-size: 1.3vw;
     margin-left:5%;
 }
 
