@@ -504,7 +504,7 @@ p2{
 .footer #container{
   
 
-    height: 45%;
+    height: 40%;
     max-width: 100%;
     overflow: hidden;
     box-sizing: border-box;
@@ -514,9 +514,9 @@ p2{
 }
 
 .footer p{
-    margin-top: 2vw;
+   
     margin-right: 1vw;
-    font-size: 1.5vw !important;
+    font-size: 1.75vw !important;
 }
 
 
