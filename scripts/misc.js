@@ -30,16 +30,16 @@ const menuLinks = document.querySelectorAll(".menu a");
 
 
 const heartImages = [
-    "assets/clickhearts/heart1.png",
-    "assets/clickhearts/heart2.png",
-    "assets/clickhearts/heart3.png",
-    "assets/clickhearts/heart4.png",
-    "assets/clickhearts/heart5.png",
-    "assets/clickhearts/heart6.png",
-    "assets/clickhearts/heart7.png",
-    "assets/clickhearts/heart8.png",
-    "assets/clickhearts/heart9.png",
-    "assets/clickhearts/heart10.png"
+    "assets/clickhearts/heart1.svg",
+    "assets/clickhearts/heart2.svg",
+    "assets/clickhearts/heart3.svg",
+    "assets/clickhearts/heart4.svg",
+    "assets/clickhearts/heart5.svg",
+    "assets/clickhearts/heart6.svg",
+    "assets/clickhearts/heart7.svg",
+    "assets/clickhearts/heart8.svg",
+    "assets/clickhearts/heart9.svg",
+    "assets/clickhearts/heart10.svg"
 ];
 
 document.addEventListener("click", (e) => {
