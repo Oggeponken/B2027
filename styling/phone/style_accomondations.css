@@ -3,45 +3,26 @@ body{
    
 }
 
-
-#accomondations-header{
-    background-image: url("../../assets/boende.png");
-   
-
-}
-
-
-.image-viewer {
+#accomondations-header {
     position: relative;
-    width: 100%;
-    max-width: 800px;
-    margin: 0 auto;
-    text-align: center;
-    margin-top: 50px;
+    overflow: hidden;
+    background-image: none !important;
 }
 
-.image-viewer img {
-   box-shadow: 0px 5px 10px gray;
-}
-
-.arrow {
+#accomondations-header video {
     position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    background-color: transparent;
-    border: none;
-    
-    font-size: 24px;
-    cursor: pointer;
-    color: #0f1100;
-}
-
-#LuroVid{
-    margin-top: 2vh;
     width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: cover;
+    top: 0;
+    left: 0;
+    z-index: 0;
 }
 
+#accomondations-header h3 {
+    position: relative;
+    z-index: 1;
+}
 
 
 
