@@ -1,44 +1,20 @@
-let fade = 0;
-window.addEventListener("wheel", function(event) {
-    fade += event.deltaY * 0.005;
-
-    fade = Math.max(0, Math.min(fade, 1));
-
-    document.querySelector(".whiteFade").style.opacity = fade*0.9;
-    document.querySelector(".intro").style.opacity = fade;
-});
-
 const video = document.getElementById("engagementVid");
-const pauseBtn = document.getElementById("pauseBtn");
-const muteBtn = document.getElementById("playBtn");
+const muteButton = document.getElementById("muteButton");
 
-pauseBtn.addEventListener("click", function() {
- 
+// Pause/play when clicking the video
+video.addEventListener("click", () => {
+    if (video.paused) {
+        video.play();
+    } else {
         video.pause();
- 
-});
-
-muteBtn.addEventListener("click", function() {
-    video.play();
-});
-document.addEventListener("keydown", function(event) {
-    if (event.code === "Space") {
-        event.preventDefault(); // prevents page scrolling
-
-        if (video.paused) {
-            video.play();
-        } else {
-            video.pause();
-        }
     }
 });
 
-const menu = document.querySelector(".menu");
+// Mute/unmute button
+muteButton.addEventListener("click", (event) => {
+    event.stopPropagation();
 
-video.addEventListener("pause", function() {
-    menu.classList.add("show");
-});
+    video.muted = !video.muted;
 
-video.addEventListener("play", function() {
-    menu.classList.remove("show");
+    muteButton.textContent = video.muted ? "Unmute" : "Mute";
 });

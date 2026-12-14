@@ -69,7 +69,12 @@ body {
     
 }
 
-
+.engagement #enagementVid #muteButton {
+    position: absolute;
+    left: 15px;
+    z-index: 1000;
+   
+}
 
 
 
