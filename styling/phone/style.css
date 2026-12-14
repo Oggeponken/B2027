@@ -72,7 +72,7 @@ body {
 
 #engagementVid{
     margin-bottom: 2vh;
-    width: 100%;
+    width: 100vw;
     height: auto;
 }
 
@@ -82,12 +82,16 @@ body {
     top:3vh;
     left: 2vw;
     z-index: 1000;
+    background-color: transparent;
+    border: none;
    
    
 }
 #mute-icon {
     width: 3vw;
     height: auto;
+    object-fit: contain;
+    display: block;
 }
 
 

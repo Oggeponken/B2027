@@ -19,6 +19,6 @@ muteButton.addEventListener("click", (event) => {
     video.muted = !video.muted;
 
     muteButton.src = video.muted
-        ? "assets/mute.jpg"
-        : "assets/unmute.jpg";
+        ? "assets/mute.svg"
+        : "assets/unmute.svg";
 });

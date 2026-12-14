@@ -74,12 +74,20 @@ body {
     top:3vh;
     left: 2vw;
     z-index: 1000;
+    background: none;
+    border: none;
    
    
+}
+
+#muteButton:hover{
+    background: none !important;
 }
 #mute-icon {
     width: 3vw;
     height: auto;
+    object-fit: contain;
+    display: block;
 }
 
 
