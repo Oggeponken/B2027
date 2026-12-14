@@ -1,6 +1,8 @@
 const video = document.getElementById("engagementVid");
 const muteButton = document.getElementById("muteButton");
 
+video.volume = 0.1;
+
 // Pause/play when clicking the video
 video.addEventListener("click", () => {
     if (video.paused) {
@@ -16,5 +18,7 @@ muteButton.addEventListener("click", (event) => {
 
     video.muted = !video.muted;
 
-    muteButton.textContent = video.muted ? "Unmute" : "Mute";
+    muteButton.src = video.muted
+        ? "assets/mute.jpg"
+        : "assets/unmute.jpg";
 });

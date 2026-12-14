@@ -69,13 +69,18 @@ body {
     
 }
 
-.engagement #enagementVid #muteButton {
+#muteButton {
     position: absolute;
-    left: 15px;
+    top:3vh;
+    left: 2vw;
     z-index: 1000;
    
+   
 }
-
+#mute-icon {
+    width: 3vw;
+    height: auto;
+}
 
 
 #p-title{
