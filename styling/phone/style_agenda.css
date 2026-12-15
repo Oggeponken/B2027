@@ -78,11 +78,18 @@ summary {
 }
 
 button.close.icon{
-
+    position:absolute;
+    top:1%;
+    right: 0.75%;
+    width:1vw;
+    height:auto;
+    background-image: url("../../assets/icons/closeicon.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
     border: none;
     display: none;
 }
-
 button.arrow{
     position:absolute;
     top:50%;
