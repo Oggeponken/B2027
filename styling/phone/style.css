@@ -201,17 +201,14 @@ header .menu {
 }
 
 .top-menu #top-button{
-   position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
+   
     background: none;
     height: 100%;
     width: auto;
     border: none;
     object-fit: contain;
-   
-    left: 10%;
-    
+
+  
 
 }
 
@@ -223,16 +220,9 @@ header .menu {
 }
 
 .top-menu #top-icon{
-    position: absolute;
-     top: 50%;
-    transform: translateY(-50%);
-    object-fit: contain;
-    max-width: 100%;
-    max-height: 75%;
+    height: 75%;
     width: auto;
-    height: auto;
-
-    left: 30%;
+    
 }
 
 .top-menu #button{
@@ -242,7 +232,8 @@ header .menu {
     width: auto;
     border: none;
     object-fit: contain;
-    
+    position: absolute;
+    left:5%
 }
 
 .top-menu button:active{
