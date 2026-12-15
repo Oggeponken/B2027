@@ -57,15 +57,18 @@ body {
 
 
 .engagement {
+    
     position: relative;
     display: flex;
     justify-content: center;
     align-items: center;
+   
     
 }
 #engagementVid{
-    height: 65vh;
+    height: 70vh;
     width: auto;
+   
     
 }
 
