@@ -30,7 +30,7 @@
 .contacts{
     margin-left: 5%;
     margin-right: 5%;
-    margin-bottom:3.5vh;
+    margin-bottom:7vh;
 }
 
 .contacts p{
@@ -42,7 +42,7 @@
     font-family: "Playwright";
     font-size: 6vw;
     font-weight: 500;
-    margin-bottom: 0.75vh;
+    margin-bottom: -1.5vh;
     margin-top: 1vh;
 
 }
