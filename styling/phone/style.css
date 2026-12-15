@@ -210,7 +210,7 @@ header .menu {
     border: none;
     object-fit: contain;
    
-    left: 10vw;
+    left: 10%;
     
 
 }
@@ -232,7 +232,7 @@ header .menu {
     width: auto;
     height: auto;
 
-    left: 30vw;
+    left: 30%;
 }
 
 .top-menu #button{
