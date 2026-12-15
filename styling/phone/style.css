@@ -201,7 +201,7 @@ header .menu {
 }
 
 .top-menu #top-button{
-   
+   position: absolute;
     background: none;
     height: 100%;
     width: auto;
@@ -221,6 +221,7 @@ header .menu {
 }
 
 .top-menu #top-icon{
+    position: absolute;
     height: 75%;
     width: auto;
     left: 30vw;
